@@ -2,7 +2,7 @@
 Harmony Sample | Aspiring Business Analyst | I am a student-athlete at the University of Arizona, where I am pursuing a Master of Science in Business Analytics (MSBA) while competing on the women’s volleyball team. I earned my B.B.A. in Strategic Management from the University of Notre Dame, with minors in Business Technology and Marketing. As both a graduate student and Division I athlete, I have developed strong leadership, teamwork, time management, and problem-solving skills. My professional interests include consulting, strategy, product management, and data analytics, and I am passionate about using data-driven insights to solve complex business challenges. | Profile - harmony.sample | Tableau Public | Harmony Sample | LinkedIn 
 
 # FEATURED WORK
-1. Card Growth Analysis: Wildcat Rewards Pilot
+Card Growth Analysis: Wildcat Rewards Pilot
 
 Audience: Jordan Ellis, VP of Card Growth, Bear Down Bank
 
@@ -18,23 +18,23 @@ What I'd change: Set a minimum customer count before ranking states by eligibili
 
 [View the workbook](https://public.tableau.com/app/profile/harmony.sample/viz/CardGrowthAnalysis-WildcatRewardsOffer_17932545502600/ExploratoryDashboard)
 
-2. Account Profitability and Service Tiers
+Account Profitability and Service Tiers
 
 Audience: Marcus Reyes, VP of Sales, Southwest Office Solutions
 
 Business question: Where is Southwest losing the most money on its accounts, and which one change should it fund in the FY2026 account service policy?
 
-Recommendation: [Your final recommendation, e.g., lower the cost to serve Inside Sales accounts]
+Recommendation: Cut the cost to serve Inside Sales by $47 per account since it's the only tier losing money.
 
 Key number: Inside Sales is the only tier that loses money after cost to serve: -$16,821.86 across 359 accounts, or about -$47 per account.
 
-Design choice: [One sentence on your final chart and the alternative you rejected]
+Design choice: A bar chart shows this answer directly, with two tiers showing a clear positive difference between average cost and profit while the Inside Sales tier shows a negative difference between cost and profit. I considered a pie chart to display total cost distribution, but it did not tell the whole story of profit comparisons.
 
 What I'd change: Look for new variables I could create from the data to deepen the analysis.
 
 [View the workbook](https://public.tableau.com/app/profile/harmony.sample/viz/AdvancinginExcelandTableauPt_2_17902322698130/AccountPortfolioDashboard)
 
-3. Product Profitability: Margin Recovery Plan
+Product Profitability: Margin Recovery Plan
 
 Audience: Anita Reyes, VP of Merchandising, Southwest Office Solutions
 
@@ -63,7 +63,9 @@ Product Pitch [Adobe Express](https://github.com/harmonysample/mis561-portfolio/
 DataCamp: Power BI [folder](https://github.com/harmonysample/mis561-portfolio/tree/main/Certifications)
 
 Introduction to Power BI [September 30, 2026](https://github.com/harmonysample/mis561-portfolio/blob/main/Certifications/Introduction%20to%20Power%20BI%20Certificate.pdf)
+
 Introduction to DAX in Power BI [October 5, 2026](https://github.com/harmonysample/mis561-portfolio/blob/main/Certifications/Introduction%20to%20DAX%20in%20Power%20BI.pdf)
+
 Data Visualization in Power BI [October 11, 2026](https://github.com/harmonysample/mis561-portfolio/blob/main/Certifications/Data%20Visualization%20in%20Power%20BI.pdf)
 
 Adobe Express [folder](https://github.com/harmonysample/mis561-portfolio/tree/main/adobe)
