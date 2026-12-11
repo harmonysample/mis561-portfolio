@@ -72,7 +72,7 @@ Adobe Express [folder](https://github.com/harmonysample/mis561-portfolio/tree/ma
 
 Data Storytelling with Adobe Express [November 2, 2026](https://github.com/harmonysample/mis561-portfolio/blob/main/adobe/%20sample-adobe-data-storytelling-badge.png)
 
-Product Pitch with Generative AI in Adobe Express [November 18, 2026](https://github.com/harmonysample/mis561-portfolio/blob/main/product-pitches-using-generative-ai-badge.png)
+Product Pitch with Generative AI in Adobe Express [November 18, 2026](https://github.com/harmonysample/mis561-portfolio/blob/main/adobe/product-pitches-using-generative-ai-badge.png)
 
 # HOW I USE AI
 I use AI tools such as Claude and Adobe Firefly to critique my dashboards against Storytelling with Data principles, brainstorm action titles and layouts, and walk me through unfamiliar steps in Tableau. I don't rely on AI for the analysis itself. Every number, calculation, and final design decision is mine, and I check each AI suggestion against my data before using it. [AI folder](https://github.com/harmonysample/mis561-portfolio/blob/main/AIFluencyforStudents-Certificate.jpg)
