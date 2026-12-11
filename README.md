@@ -60,7 +60,7 @@ Data Storytelling Work Sample [Adobe Express](https://github.com/harmonysample/m
 Product Pitch [Adobe Express](https://github.com/harmonysample/mis561-portfolio/blob/main/adobe/sample-product-pitch.pdf): A pitch deck asking Renee Castillo to approve a six-week first phase replacing those 440 cards. PDF · Adobe Express
 
 # TRAINING & CREDENTIALS
-DataCamp: Power BI [folder](https://github.com/harmonysample/mis561-portfolio/tree/main/Certifications)
+DataCamp: Power BI [folder](https://github.com/harmonysample/mis561-portfolio/tree/main/power-bi%20)
 
 Introduction to Power BI [September 30, 2026](https://github.com/harmonysample/mis561-portfolio/blob/main/Certifications/Introduction%20to%20Power%20BI%20Certificate.pdf)
 
