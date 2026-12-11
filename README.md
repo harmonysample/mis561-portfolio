@@ -62,11 +62,11 @@ Product Pitch [Adobe Express](https://github.com/harmonysample/mis561-portfolio/
 # TRAINING & CREDENTIALS
 DataCamp: Power BI [folder](https://github.com/harmonysample/mis561-portfolio/tree/main/power-bi%20)
 
-Introduction to Power BI [September 30, 2026](https://github.com/harmonysample/mis561-portfolio/blob/main/Certifications/Introduction%20to%20Power%20BI%20Certificate.pdf)
+Introduction to Power BI [September 30, 2026](https://github.com/harmonysample/mis561-portfolio/blob/main/power-bi%20/Introduction%20to%20Power%20BI%20Certificate.pdf)
 
-Introduction to DAX in Power BI [October 5, 2026](https://github.com/harmonysample/mis561-portfolio/blob/main/Certifications/Introduction%20to%20DAX%20in%20Power%20BI.pdf)
+Introduction to DAX in Power BI [October 5, 2026](https://github.com/harmonysample/mis561-portfolio/blob/main/power-bi%20/Introduction%20to%20DAX%20in%20Power%20BI.pdf)
 
-Data Visualization in Power BI [October 11, 2026](https://github.com/harmonysample/mis561-portfolio/blob/main/Certifications/Data%20Visualization%20in%20Power%20BI.pdf)
+Data Visualization in Power BI [October 11, 2026](https://github.com/harmonysample/mis561-portfolio/blob/main/power-bi%20/Data%20Visualization%20in%20Power%20BI.pdf)
 
 Adobe Express [folder](https://github.com/harmonysample/mis561-portfolio/tree/main/adobe)
 
