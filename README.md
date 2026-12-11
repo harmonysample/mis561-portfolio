@@ -16,7 +16,7 @@ Design choice: A sorted horizontal bar chart of eligible customers by state, wit
 
 What I'd change: Set a minimum customer count before ranking states by eligibility rate, so a small state doesn't look stronger than the data supports.
 
-View the workbook
+[View the workbook](https://public.tableau.com/app/profile/harmony.sample/viz/CardGrowthAnalysis-WildcatRewardsOffer_17932545502600/ExploratoryDashboard)
 
 2. Account Profitability and Service Tiers
 
@@ -32,7 +32,7 @@ Design choice: [One sentence on your final chart and the alternative you rejecte
 
 What I'd change: Look for new variables I could create from the data to deepen the analysis.
 
-View the workbook
+[View the workbook](https://public.tableau.com/app/profile/harmony.sample/viz/AdvancinginExcelandTableauPt_2_17902322698130/AccountPortfolioDashboard)
 
 3. Product Profitability: Margin Recovery Plan
 
@@ -48,74 +48,28 @@ Design choice: A sorted horizontal bar chart ranking every subcategory by profit
 
 What I'd change: Start earlier, so I could spend more time testing visualization options for the explanatory chart.
 
-View the workbook
+[View the workbook](https://public.tableau.com/app/profile/harmony.sample/viz/AdvancinginExcelandTableauPt_1_17895452575760/ExploratoryDashboard)
 
 # MORE WORK
-Card Portfolio Review: Contactless Readiness (Tableau): Identified which non-contactless cards Bear Down Bank should replace early, how many there are, and what it will cost.
+Card Portfolio Review: Contactless Readiness [Tableau](https://public.tableau.com/app/profile/harmony.sample/viz/CardPortfolioReviewContactlessReadiness_17924587807810/ExploratoryDash): Identified which non-contactless cards Bear Down Bank should replace early, how many there are, and what it will cost.
 
-Power BI Training Story (Tableau): A Tableau story summarizing my DataCamp Power BI training.
+Power BI Training Story [Tableau](https://public.tableau.com/app/profile/harmony.sample/viz/PowerBITrainingCertifications_17908270910850/PowerBIStory): A Tableau story summarizing my DataCamp Power BI training.
 
-Data Storytelling Work Sample (Adobe Express): A one-page brief recommending that Renee Castillo replace 440 non-contactless cards now for $3,520 and let the other 1,253 renew on schedule. PDF · Adobe Express
+Data Storytelling Work Sample [Adobe Express](https://github.com/harmonysample/mis561-portfolio/blob/main/adobe/sample-data-storytelling.pdf): A one-page brief recommending that Renee Castillo replace 440 non-contactless cards now for $3,520 and let the other 1,253 renew on schedule. PDF · Adobe Express
 
-Product Pitch (Adobe Express): A pitch deck asking Renee Castillo to approve a six-week first phase replacing those 440 cards. PDF · Adobe Express
+Product Pitch [Adobe Express](https://github.com/harmonysample/mis561-portfolio/blob/main/adobe/sample-product-pitch.pdf): A pitch deck asking Renee Castillo to approve a six-week first phase replacing those 440 cards. PDF · Adobe Express
 
 # TRAINING & CREDENTIALS
-DataCamp: Power BI (folder)
+DataCamp: Power BI [folder](https://github.com/harmonysample/mis561-portfolio/tree/main/Certifications)
 
-Introduction to Power BI (September 30, 2026)
-Introduction to DAX in Power BI (October 5, 2026)
-Data Visualization in Power BI (October 11, 2026)
+Introduction to Power BI [September 30, 2026](https://github.com/harmonysample/mis561-portfolio/blob/main/Certifications/Introduction%20to%20Power%20BI%20Certificate.pdf)
+Introduction to DAX in Power BI [October 5, 2026](https://github.com/harmonysample/mis561-portfolio/blob/main/Certifications/Introduction%20to%20DAX%20in%20Power%20BI.pdf)
+Data Visualization in Power BI [October 11, 2026](https://github.com/harmonysample/mis561-portfolio/blob/main/Certifications/Data%20Visualization%20in%20Power%20BI.pdf)
 
-Adobe Express (folder)
+Adobe Express [folder](https://github.com/harmonysample/mis561-portfolio/tree/main/adobe)
 
-Data Storytelling with Adobe Express (November 2, 2026)
-Product Pitch with Generative AI in Adobe Express (November 18, 2026)
+Data Storytelling with Adobe Express [November 2, 2026](https://github.com/harmonysample/mis561-portfolio/blob/main/adobe/%20sample-adobe-data-storytelling-badge.png)
+Product Pitch with Generative AI in Adobe Express [November 18, 2026](https://github.com/harmonysample/mis561-portfolio/blob/main/product-pitches-using-generative-ai-badge.png)
 
 # HOW I USE AI
-I use AI tools like Claude and Adobe Firefly to critique my dashboards against Storytelling with Data principles, brainstorm action titles and layouts, and walk me through unfamiliar steps in Tableau. I don't rely on AI for the analysis itself: every number, calculation, and final design decision is mine, and I check each AI suggestion against my data before using it. (AI folder)
-
-# COURSE LOG
-Introduction to Power BI (September 30, 2026)
-
-Power BI Training Story
-
-Introduction to DAX in Power BI (October 5, 2026)
-
-Power BI Training Story
-
-In Flex 3, I built a calculated field in Tableau called Profit Margin (%) using the Num Order Info table (SUM([Profit])/SUM([Revenue])) to compare subcategory performance in my applied chart. In Power BI, I would build this as a measure, Profit Margin (%) = DIVIDE(SUM('Num Order Info'[Profit]), SUM('Num Order Info'[Revenue])), because margin is a ratio of totals, and averaging row-by-row percentages across a subcategory or region gives the wrong answer. With a measure, Anita can filter margin by category, region, or month accurately and answer her own follow-up questions without waiting for a new report.
-
-Data Visualization in Power BI (October 11, 2026)
-
-Power BI Training Story
-
-In Power BI, I would rebuild my Flex 3 subcategory margin view as a table with conditional formatting on the margin column. Any subcategory losing money would show up in red right in the table Anita already reads, so she wouldn't need a separate chart. I would calculate margin with the DAX measure DIVIDE(SUM('Num Order Info'[Profit]), SUM('Num Order Info'[Revenue])), so it is always total profit divided by total revenue and stays accurate as Anita filters by category, region, or month.
-
-Choosing tools at Southwest: I would use Excel for small tables that colleagues need to edit themselves. I would use Tableau for designed presentations where I control each interaction through dashboard actions. I would use Power BI for recurring reports and exploratory work, because measures and default cross-filtering let readers answer their own follow-up questions. My gap is that I have never published to the Power BI Service. To close it, I will publish my margin report to a Service trial workspace.
-
-Data Storytelling with Adobe Express (November 2, 2026)
-
-Work sample for Renee Castillo, Director of Card Operations at Bear Down Bank: replace 440 non-contactless cards now for $3,520, and let the other 1,253 renew on schedule.
-
-Work sample (PDF) · Adobe Express
-
-Design choice: I used a quarterly bar chart that splits the 1,253 cards renewing by March 2027 from the 440 that won't, because Renee needs to see why the cutoff is where it is. I considered the monthly timeline from my Tableau analysis, but 48 bars slowed the reader down.
-
-AI use: I used Claude (Opus 5.5) on November 2–3, 2026 to generate logo concepts for Elpmas Solutions, mock up a page layout, and walk me through building my quarterly bar chart in Tableau.
-
-Anthropic. (2026). Claude (Opus 5.5) [Large language model]. https://claude.ai
-
-Prompts:
-
-"can you create a logo for elpmas solutions? Hex colors: Arroyo Blue - HEX: #106AB1 ; Rain - HEX: 81CEEB; fonts: Garamond Premier Pro ; Hepta Slab; make it creative and make it with the letters "ES""
-"can you just build a layout of wht the one pager should look like so i have an idea"
-"can you walk me through step by step how to build a quarterly bar chart in tableau"
-Product Pitch with Generative AI in Adobe Express (November 18, 2026)
-
-Pitch to Renee Castillo, Director of Card Operations at Bear Down Bank: approve a six-week first phase to replace 440 non-contactless cards this quarter and track the other 1,253 through renewal.
-
-Pitch deck (PDF) · Adobe Express
-
-Toughest objection: "Why spend $3,520 now when every card will renew on its own eventually?" Slide 3 answers it: none of the 440 cards renew before April 2027, and 211 of them not until October 2027 or later, so waiting would leave them unable to tap for a year or more.
-
-AI use: Claude (Opus 5.5), November 18, 2026, to brainstorm action titles and a slide layout. Adobe Firefly, November 18, 2026, to generate an image of a contactless card. I didn't use the image because Firefly kept adding random numbers and logos.
+I use AI tools such as Claude and Adobe Firefly to critique my dashboards against Storytelling with Data principles, brainstorm action titles and layouts, and walk me through unfamiliar steps in Tableau. I don't rely on AI for the analysis itself. Every number, calculation, and final design decision is mine, and I check each AI suggestion against my data before using it. [AI folder](https://github.com/harmonysample/mis561-portfolio/blob/main/AIFluencyforStudents-Certificate.jpg)
