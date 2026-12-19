@@ -2,6 +2,25 @@
 Harmony Sample | Aspiring Business Analyst | I am a student-athlete at the University of Arizona, where I am pursuing my MSBA (Master of Science in Business Analytics) while competing on the women’s volleyball team. I earned my BBA in Strategic Management from the University of Notre Dame, with minors in Business Technology and Marketing. My professional interests include consulting, strategy, product management, and data analytics, and I am passionate about using data-driven insights to solve complex business challenges. | [Profile - harmony.sample | Tableau Public](https://public.tableau.com/app/profile/harmony.sample/vizzes) | [Harmony Sample | LinkedIn](https://www.linkedin.com/in/harmonysample/)
 
 # FEATURED WORK
+
+Brand Standard Application in Tableau: IMDb Movies 2000–2022
+
+Audience: Dana Ruiz, VP of Advertising Sales, IMDb
+
+Business question: Which genres should lead next year's ad pitch to studios?
+
+Recommendation: Lead with Action and Animation, and offer Biography as a third option.
+
+Key number: Action averages 23,917 votes per movie and Animation averages 23,850, about 50% more than fourth-ranked Adventure (15,647). Biography averages 23,749 but had the fewest votes of the three in 2022.
+
+Design choice: A sorted bar chart ranks genres by average votes per movie, and a line chart shows the top three over time. I rejected the idea of using a treemap because near-equal values like Action and Animation are hard to compare (visually) by area.
+
+What I'd change: Dig a little deeper to count movies under every genre they list (not just the first) to test whether the rankings hold.
+
+AI use: Claude helped with the calculated fields, chart guidance, titles, as well as formatting and editing text, December 18, 2026.
+
+[View the workbook](https://public.tableau.com/app/profile/harmony.sample/viz/DataPlusMovies2000-2023_17976447978360/DataMoviesIMDBDashboard#2)
+
 Card Growth Analysis: Wildcat Rewards Pilot
 
 Audience: Jordan Ellis, VP of Card Growth, Bear Down Bank
