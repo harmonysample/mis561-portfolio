@@ -17,7 +17,7 @@ Design choice: A sorted bar chart ranks genres by average votes per movie, and a
 
 What I'd change: Dig a little deeper to count movies under every genre they list (not just the first) to test whether the rankings hold.
 
-AI use: Claude helped with the calculated fields, chart guidance, titles, as well as formatting and editing text, December 18, 2026.
+AI use: Claude helped with the calculated fields, brainstorming chart types and titles, as well as formatting and editing text, December 18, 2026.
 
 [View the workbook](https://public.tableau.com/app/profile/harmony.sample/viz/DataPlusMovies2000-2023_17976447978360/DataMoviesIMDBDashboard#2)
 
